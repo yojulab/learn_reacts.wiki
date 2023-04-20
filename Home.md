@@ -1,2 +1,2 @@
 - https://ko.reactjs.org/
-- YouTube - Refer : 초보 React 개발자가 자주 하는 6가지 실수
+- Refer 주요 사항 풀이 필요 - [YouTube : 초보 React 개발자가 자주 하는 6가지 실수](https://youtu.be/KxHOHg5raQ4)
